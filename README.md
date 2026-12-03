@@ -1,5 +1,6 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 28/11/2026
+## NAME: RITHIKA PRIYADHARSHINI
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -41,8 +42,8 @@ To create the solid model from given drawing and section the solid model
 ![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
 ## OUTPUT:
-
-## RESULT:
+<img width="1600" height="794" alt="4 1 SOL" src="https://github.com/user-attachments/assets/d179f427-9f6d-4c88-9701-9912dba94422" />
+<img width="837" height="592" alt="Screenshot 2026-12-03 182427" src="https://github.com/user-attachments/assets/b830dbb7-9833-4b47-bc7d-0c4dd0c2abaf" />
 
 Thus, the cut section for solid model is created.
 

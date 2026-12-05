@@ -12,10 +12,9 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
-
+1Launch a new design file and click on the Create Sketch option.
+2.Choose the appropriate reference plane on which the sketch needs to be created.
+3.Utilize the available sketch tools, such as Line, Circle, Arc, Rectangle, and Polygon, to construct the required 2D drawing according to the given diagram
 ![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
 
 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
